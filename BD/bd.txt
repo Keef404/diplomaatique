@@ -1,0 +1,51 @@
+Relationnelle :
+SQLITE
+
+Info : 
+Numéro RAA
+DATE publication
+Préfecture id 
+Préfecture name
+Nom fichier JSON & chemin
+Le titre
+Source pdf
+
+sommaire : 
+nb page 
+titre	
+page debut
+page fin
+
+title page :
+numéro 
+titre
+lieu 
+auteur
+date
+signataire
+null
+
+Contenue :
+service
+visas
+sur
+considerant
+dispositif
+articles
+autre
+type
+
+
+
+
+05/04/2026
+
+BD, script qui récupe toute les infos des json et les met dans la bd
+
+script qui récupe 1 fichiers json et la met dans la bd
+
+J'ai mis visas + articles dans txt complet 
+Je met quoi de + ? C'est assez ? Sur peut etre ? Dispositif ?
+Chemin pdf je pensais au chemin en local et pas le lien 
+
+Sur visas faudrait enlever "visa" avant chaque txt
