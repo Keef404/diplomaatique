@@ -28,7 +28,7 @@ L'équipe a ensuite repris et fait évoluer une partie de ce travail.
 
 Équipe de 6 étudiants : Idriss Haroussi, Tmyaa, Rayane R, Amina, Nadhifat et Enock Kuevi (kuevi / Keef404).
 
-Autre contributeur de l'historique : aurore (initialisation du dépôt et code de départ).
+Enseignante : Aurore (initialisation du dépôt et code de départ, publiés avec son accord).
 
 ## Stack
 
