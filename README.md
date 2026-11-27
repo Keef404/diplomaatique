@@ -12,20 +12,23 @@ Le projet exploite les fichiers produits par [Attrap](https://git.laquadrature.n
 
 ## Ma contribution
 
-13 commits hors fusions dans le dépôt de l'équipe. D'après cet historique :
+Dans la répartition de l'équipe, j'étais responsable de l'extraction du sommaire (`Extract_summary`) et du numéro de dossier (`Extract_dossier`). J'ai 13 commits hors fusions dans le dépôt d'origine. D'après cet historique :
 
+- **sommaire** (`extractors/summary.py`) : numéro d'acte, titre, pagination convertie en entiers et calcul de la page de fin ; `git blame` m'attribue 97 des 147 lignes de ce fichier ;
+- **numéro de dossier** : fonction `extract_dossier` par expression régulière et son branchement ;
 - **découpage des recueils** : isolation du texte de chaque arrêté par blocs pour éviter les doublons ;
-- **extraction d'informations** : lieu (« Fait à »), signataire, numéro de dossier par expression régulière ;
+- **autres extractions** : lieu (« Fait à ») et signataire ;
 - **structuration** : visas mis en forme en objets JSON ;
-- **sommaire** (`extractors/summary.py`) : pagination convertie en entiers et ajout de la page de fin ; environ deux tiers des lignes de ce fichier dans la version publiée me sont attribuées par `git blame` (97 sur 147) ;
-- **fiabilité** : prise en charge des encodages UTF-8 et latin-1 ;
-- ajout de données de préfectures et fusions de branches.
+- **fiabilité** : encodages UTF-8 et latin-1, numéros de dossier longs ;
+- ajout de données pour 6 préfectures (non publiées ici) et fusions de branches.
 
 L'équipe a ensuite repris et fait évoluer une partie de ce travail.
 
 ## Équipe
 
-D'après l'historique git : Idriss Haroussi, aurore, Tmyaa, Rayane R, Amina, Nadhifat et Enock Kuevi (kuevi / Keef404).
+Équipe de 6 étudiants : Idriss Haroussi, Tmyaa, Rayane R, Amina, Nadhifat et Enock Kuevi (kuevi / Keef404).
+
+Autre contributeur de l'historique : aurore (initialisation du dépôt et code de départ).
 
 ## Stack
 
@@ -44,7 +47,7 @@ un fichier JSON par arrêté
 BD/Script/  (création et import SQLite)  ->  BD/app.py  (recherche, filtres, export, statistiques)
 ```
 
-`arrete_separate.py`, `Arrete_sep_full.py` et `cleaner.py` sont des scripts antérieurs. `NOTES_ORIGINALES.txt` et `BD/bd.txt` sont les notes de l'équipe.
+`arrete_separate.py`, `Arrete_sep_full.py` et `cleaner.py` proviennent de l'initialisation du dépôt. `NOTES_ORIGINALES.txt` et `BD/bd.txt` sont les notes de l'équipe.
 
 ## Lancement
 
